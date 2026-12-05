@@ -57,10 +57,10 @@ description: 整理 AI 助手的长期记忆：把杂乱记忆统一成「时间
 
 ## 在 Muse 上使用（适配边界）
 
-Muse 自带一套记忆地盘，本 skill 只动其中五处，其余一律只读：
+Muse 自带一套记忆地盘，本 skill 只动五类记忆文件：`MEMORY.md`、`memory/scenes/`、`USER.md`、`AGENTS.md`、`TOOLS.md`，其余一律只读：
 
-- **只动五处**：根目录 `MEMORY.md`（总入口）、`memory/scenes/`（除用户类、规矩类外的大类文件）、根目录 `USER.md`（用户类专用文件，固定区 + 动态区两块）、根目录 `AGENTS.md`（规矩类专用文件，固定区 + 动态区两块；该文件里非规矩类的其他内容不动）、根目录 `TOOLS.md`（工具记忆专用，按工具名分节；见「工具记忆」一节）。scenes 已存在直接接入，没有才新建；不建 `scenes/用户.md`、`scenes/规矩.md`，已有的按对应小节规则并入 USER.md / AGENTS.md。
-- **运行配置，不归本 skill**：根目录 `SOUL.md` 与 `IDENTITY.md` 是 AI 自身的运行配置文件，不属于长期记忆系统，不参与记忆整理、流水账和生命周期管理；本 skill 不动、不检查、不审计这两个文件（见「AI 自身档案」一节）。
+- **只动五类记忆文件**：根目录 `MEMORY.md`（总入口）、`memory/scenes/`（除用户类、规矩类外的大类文件）、根目录 `USER.md`（用户类专用文件，固定区 + 动态区两块）、根目录 `AGENTS.md`（规矩类专用文件，固定区 + 动态区两块；该文件里非规矩类的其他内容不动）、根目录 `TOOLS.md`（工具记忆专用，按工具名分节；见「工具记忆」一节）。scenes 已存在直接接入，没有才新建；不建 `scenes/用户.md`、`scenes/规矩.md`，已有的按对应小节规则并入 USER.md / AGENTS.md。
+- **运行配置，不归本 skill**：`SOUL.md` 与 `IDENTITY.md` 属于 AI 运行配置，不属于本 skill 的记忆管理范围，只允许作为独立配置文件存在，不参与记忆整理；本 skill 不动、不检查、不审计这两个文件（见「AI 自身档案」一节）。
 - **系统管的，不动**：`memory/bank/`、`memory/index/` 由 Muse 系统维护——不整理、不搬动、不改写。
 - **系统维护的档案，不归本 skill**：`memory/people/`、`memory/groups/`、`memory/products/` 不纳入大类整理。
 - **日期日志就是原始账**：`memory/` 根目录下按日命名的文件，对应本 skill 的 logs，留在原地，只用来核对时间戳与事实，不搬家、不改名。
